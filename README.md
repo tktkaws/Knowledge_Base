@@ -23,6 +23,19 @@ README を除く記事数が5件以上のカテゴリを掲載しています。
 
 ## 履歴
 
+- 2026-11-29 [サイトマップ(sitemap.xml)の基礎](./other/sitemap.md)
+- 2026-11-29 [クロスサイトスクリプティング（XSS）の原因と対策](./other/xss.md)
+- 2026-11-28 [theme.jsonによるデザイン設定とスタイル管理](./wordpress/theme-json-design-settings.md)
+- 2026-11-27 [ブロックテーマとtheme.json](./wordpress/block-theme-and-theme-json.md)
+- 2026-11-26 [SSL/TLSとは何か — HTTPSの仕組みと暗号化の基礎](./other/ssl-tls-basics.md)
+- 2026-11-25 [WordPressでのJSON-LDとサイトマップの設定方法](./other/wordpress-jsonld-sitemap.md)
+- 2026-11-24 [Webフォームからのメール送信 — セキュアな実装のポイント](./other/web-form-email-security.md)
+- 2026-11-23 [WAF（Web Application Firewall）の役割と導入判断の基準](./other/waf.md)
+- 2026-11-22 [SSL証明書の種類と選び方 — DV・OV・EV・ワイルドカード](./other/ssl-certificate-types.md)
+- 2026-11-21 [SPF / DKIM / DMARCの仕組み — なりすましメールを防ぐ3つの認証技術](./other/spf-dkim-dmarc.md)
+- 2026-11-20 [Webサイトのセキュリティヘッダー設定 — CSP・X-Frame-Options・HSTS](./other/security-headers.md)
+- 2026-11-19 [Puppeteerの基本 — ヘッドレスブラウザ操作の入門](./other/puppeteer.md)
+- 2026-11-18 [Nginxの設定ファイルの読み方と基本設定](./other/nginx-config-basics.md)
 - 2026-11-17 [VPATについて — 製品のアクセシビリティ適合を報告する書式](./a11y/vpat.md)
 - 2026-11-16 [APG記事群 — 30パターン、共通原則、既存実装記事の対応](./APG/README.md)
 - 2026-11-16 [アクセシブルな同意バナーの実装 — フォーカス順と拒否できること](./a11y/accessible-consent-banner.md)
