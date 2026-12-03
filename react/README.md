@@ -3,7 +3,7 @@
 ## 基礎
 - [x] [JSXの仕組み — なぜHTMLっぽく書けるのか](./jsx-basics.md)
 - [x] [コンポーネントの作り方 — 関数コンポーネントとprops](./components-and-props.md)
-- [ ] 条件付きレンダリングのパターン
+- [x] [条件付きレンダリングのパターン](./conditional-rendering.md)
 - [ ] リストレンダリングとkey属性の重要性
 - [ ] childrenプロパティとコンポジションパターン
 
