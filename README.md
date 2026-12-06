@@ -23,6 +23,7 @@ README を除く記事数が5件以上のカテゴリを掲載しています。
 
 ## 履歴
 
+- 2026-12-06 [リストレンダリングとkey属性の重要性](./react/list-rendering-and-keys.md)
 - 2026-11-29 [サイトマップ(sitemap.xml)の基礎](./other/sitemap.md)
 - 2026-11-29 [クロスサイトスクリプティング（XSS）の原因と対策](./other/xss.md)
 - 2026-11-28 [theme.jsonによるデザイン設定とスタイル管理](./wordpress/theme-json-design-settings.md)
