@@ -12,6 +12,7 @@ README を除く記事数が5件以上のカテゴリを掲載しています。
 | [html](./html/) | HTML — セマンティクス、フォーム、構造化データ、モダンHTML |
 | [css](./css/) | CSS — レイアウト、アニメーション、モダンCSS |
 | [js](./js/) | JavaScript — 基礎、非同期処理、DOM操作、モダンJS |
+| [react](./react/) | React — コンポーネント、State、フック、設計パターン |
 | [a11y](./a11y/) | アクセシビリティ — 基礎概念、ガイドライン、WAI-ARIA、コンポーネント、テスト |
 | [APG](./APG/README.md) | ARIA Authoring Practices Guide — 30パターンの要約と既存実装記事の編纂 |
 | [wcag](./wcag/) | WCAG — 達成基準ごとの解説（2.0 / 2.1 / 2.2） |
@@ -23,6 +24,7 @@ README を除く記事数が5件以上のカテゴリを掲載しています。
 
 ## 履歴
 
+- 2026-12-07 [childrenプロパティとコンポジションパターン](./react/children-and-composition.md)
 - 2026-12-06 [リストレンダリングとkey属性の重要性](./react/list-rendering-and-keys.md)
 - 2026-11-29 [サイトマップ(sitemap.xml)の基礎](./other/sitemap.md)
 - 2026-11-29 [クロスサイトスクリプティング（XSS）の原因と対策](./other/xss.md)

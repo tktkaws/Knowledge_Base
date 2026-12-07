@@ -5,7 +5,7 @@
 - [x] [コンポーネントの作り方 — 関数コンポーネントとprops](./components-and-props.md)
 - [x] [条件付きレンダリングのパターン](./conditional-rendering.md)
 - [x] [リストレンダリングとkey属性の重要性](./list-rendering-and-keys.md)
-- [ ] childrenプロパティとコンポジションパターン
+- [x] [childrenプロパティとコンポジションパターン](./children-and-composition.md)
 
 ## State管理
 - [ ] useStateの基本と状態更新のルール

@@ -662,7 +662,7 @@ export default function App() {
 
 この例では、`h2`と`p`のJSXが`Card`の`children`へ渡る。レイアウトや外枠を担当するコンポーネントでよく使う。
 
-`children`を使ったコンポジションの設計は、別記事「childrenプロパティとコンポジションパターン」で詳しく扱う。
+`children`を使ったコンポジションの設計は、[childrenプロパティとコンポジションパターン](./children-and-composition.md)で扱う。
 
 ## コンポーネントのexportとimport
 
