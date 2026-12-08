@@ -8,7 +8,7 @@
 - [x] [childrenプロパティとコンポジションパターン](./children-and-composition.md)
 
 ## State管理
-- [ ] useStateの基本と状態更新のルール
+- [x] [useStateの基本と状態更新のルール](./usestate-basics.md)
 - [ ] useReducerの使い方 — 複雑な状態管理
 - [ ] 状態のリフトアップ — 親子間のデータ共有
 - [ ] useContextの基本 — プロップドリリングの解消

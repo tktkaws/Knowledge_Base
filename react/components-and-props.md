@@ -501,7 +501,7 @@ function ProductSummary({ product }) {
 }
 ```
 
-propsを変更する代わりに、親が新しいpropsを渡すか、状態を更新する。状態については`useState`の記事で扱う。
+propsを変更する代わりに、親が新しいpropsを渡すか、状態を更新する。状態の更新は、[useStateの基本と状態更新のルール](./usestate-basics.md)で扱う。
 
 > 参照: [React — Components and Hooks must be pure](https://react.dev/reference/rules/components-and-hooks-must-be-pure)
 
