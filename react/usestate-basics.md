@@ -178,7 +178,7 @@ const [tasks, setTasks] = useState(createTasks);
 |---|---|
 | バラバラに変わる | `useState`を分ける。例：入力中の文字と、ダイアログの開閉 |
 | 同時に変わる一つのまとまり | オブジェクトを1つの`useState`に入れる。例：氏名と住所 |
-| 次の値が条件分岐で何通りにも分かれる | `useReducer`を検討する（別記事） |
+| 次の値が条件分岐で何通りにも分かれる | [useReducer](./usereducer.md)を検討する |
 
 - オブジェクトにまとめたからといって、プロパティを直接代入しない
 - 子へ渡すのは、今の状態と、更新を伝える関数。子が親の状態を直接書き換えない
@@ -187,7 +187,7 @@ const [tasks, setTasks] = useState(createTasks);
 
 - [コンポーネントの作り方 — 関数コンポーネントとprops](./components-and-props.md)
 - [リストレンダリングとkey属性の重要性](./list-rendering-and-keys.md)
-- useReducerの使い方 — 分岐の多い更新（チェックリスト上の別テーマ）
+- [useReducerの使い方 — 複雑な状態管理](./usereducer.md)
 - 状態のリフトアップ — 親子で同じ状態を共有する（チェックリスト上の別テーマ）
 
 ## まとめ
