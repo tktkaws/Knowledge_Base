@@ -188,7 +188,7 @@ const [tasks, setTasks] = useState(createTasks);
 - [コンポーネントの作り方 — 関数コンポーネントとprops](./components-and-props.md)
 - [リストレンダリングとkey属性の重要性](./list-rendering-and-keys.md)
 - [useReducerの使い方 — 複雑な状態管理](./usereducer.md)
-- 状態のリフトアップ — 親子で同じ状態を共有する（チェックリスト上の別テーマ）
+- [状態のリフトアップ — 親子間のデータ共有](./lifting-state-up.md)
 
 ## まとめ
 

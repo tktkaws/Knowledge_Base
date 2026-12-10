@@ -10,7 +10,7 @@
 ## State管理
 - [x] [useStateの基本と状態更新のルール](./usestate-basics.md)
 - [x] [useReducerの使い方 — 複雑な状態管理](./usereducer.md)
-- [ ] 状態のリフトアップ — 親子間のデータ共有
+- [x] [状態のリフトアップ — 親子間のデータ共有](./lifting-state-up.md)
 - [ ] useContextの基本 — プロップドリリングの解消
 
 ## 副作用・ライフサイクル

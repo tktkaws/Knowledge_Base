@@ -234,7 +234,7 @@ const [state, dispatch] = useReducer(tasksReducer, createInitialState(owner));
 
 - [useStateの基本と状態更新のルール](./usestate-basics.md)
 - [リストレンダリングとkey属性の重要性](./list-rendering-and-keys.md)
-- 状態のリフトアップ — 親子で同じ状態を共有する（チェックリスト上の別テーマ）
+- [状態のリフトアップ — 親子間のデータ共有](./lifting-state-up.md)
 
 ## まとめ
 
