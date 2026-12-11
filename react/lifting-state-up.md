@@ -175,7 +175,7 @@ function SearchField({ value, onChange }) {
 | 間のコンポーネントは値を使わないが、さらに上の画面も使う | 実際に読むコンポーネントまで上げる。途中はpropsを渡すだけ |
 
 - 使わない親まで上げると、関係のないコンポーネントまでpropsが増える。この通過はプロップドリリングと呼ばれる
-- 通過が深くなったときの共有は、`useContext`の記事で扱う
+- 通過が深くなったときの共有は、[useContextの基本 — プロップドリリングの解消](./usecontext.md)で扱う
 - 更新の分岐が多い値を親へ上げたあとも、計算自体は`useState`か`useReducer`のどちらでもよい
 
 > 参照: [React — Sharing State Between Components](https://react.dev/learn/sharing-state-between-components)
@@ -185,7 +185,7 @@ function SearchField({ value, onChange }) {
 - [useStateの基本と状態更新のルール](./usestate-basics.md)
 - [useReducerの使い方 — 複雑な状態管理](./usereducer.md)
 - [childrenプロパティとコンポジションパターン](./children-and-composition.md)
-- useContextの基本 — プロップドリリングの解消（チェックリスト上の別テーマ）
+- [useContextの基本 — プロップドリリングの解消](./usecontext.md)
 
 ## まとめ
 

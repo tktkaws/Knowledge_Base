@@ -11,7 +11,7 @@
 - [x] [useStateの基本と状態更新のルール](./usestate-basics.md)
 - [x] [useReducerの使い方 — 複雑な状態管理](./usereducer.md)
 - [x] [状態のリフトアップ — 親子間のデータ共有](./lifting-state-up.md)
-- [ ] useContextの基本 — プロップドリリングの解消
+- [x] [useContextの基本 — プロップドリリングの解消](./usecontext.md)
 
 ## 副作用・ライフサイクル
 - [ ] useEffectの基本 — 依存配列の正しい設定
